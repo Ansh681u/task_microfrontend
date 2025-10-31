@@ -1,0 +1,11 @@
+{
+  "name": "microfront-root",
+  "private": true,
+  "scripts": {
+    "install-all": "npm --prefix host install && npm --prefix chat install && npm --prefix email install",
+    "start": "concurrently \"npm --prefix host run start\" \"npm --prefix chat run start\" \"npm --prefix email run start\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
